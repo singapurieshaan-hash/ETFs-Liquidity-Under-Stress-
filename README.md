@@ -27,6 +27,9 @@ Outputs go to `output/`: `summary.csv`, per-ETF feature files, three charts, and
 - FLQL trades roughly 75x less dollar volume than QUAL, so a $1M order is a large share of its day.
 - A $1M trade moves FLQL's price far more than its peers', and the gap widens in high-VIX periods.
 
+**Price impact, calm vs. stressed markets**
+![Price impact: calm vs. high-VIX days](output/price_impact_stress.png)
+
 ## Measures
 - **Dollar volume and order size:** median daily dollars traded (close x volume); $1M as a % of that.
 - **Price impact (Amihud):** median absolute daily return in bps per $1M traded.
