@@ -1,0 +1,5 @@
+ticker,median_daily_$vol_mm,$1M_order_as_%_of_daily_vol,price_impact_bps_per_$1M,price_impact_normal,price_impact_high_vix,daily_$vol_normal_mm,daily_$vol_high_vix_mm,spread_proxy_bps,spread_proxy_normal,spread_proxy_high_vix,impact_vs_SPY_x,stress_impact_ratio
+FLQL,2.45,40.815,18.283,16.304,28.291,2.329,2.886,42.414,6.217,94.165,13221.212,1.735
+QUAL,187.54,0.533,0.239,0.224,0.288,180.97,264.09,37.859,0.0,84.803,172.558,1.285
+SPHQ,65.888,1.518,0.805,0.77,1.049,62.081,89.839,42.145,21.499,83.976,582.456,1.362
+SPY,35646.88,0.003,0.001,0.001,0.002,33963.222,43976.78,43.33,0.0,100.043,1.0,1.451
